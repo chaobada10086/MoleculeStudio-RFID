@@ -1,0 +1,16 @@
+/vendor/
+/build/
+/dist/
+*.p12
+*.jks
+*.keystore
+*.apk
+*.dex
+*.so
+*.db
+*.sqlite*
+*.xls*
+*.log
+local.properties
+.gradle/
+.idea/
