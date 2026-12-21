@@ -1,4 +1,6 @@
-# MoleculeStudio RFID
+﻿# MoleculeStudio RFID
+
+[![License MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 [桌面版 MoleculeStudio](https://github.com/chaobada10086/MoleculeStudio) 的 Android 试剂库存客户端，面向 Android 6.0 RFID 手持机。支持查看和编辑试剂记录、新瓶入库、盘点、查找和报废。应用包名为 `com.lab.rfidinventory`，清单版本为 `3.2.2-MS128`（34），最低 API 21，目标 API 23。
 
@@ -44,4 +46,6 @@ vendor/jniLibs/mips/libModuleAPI_Android.so
 
 ## 许可
 
-项目源码采用 [Apache License 2.0](LICENSE)。第三方构建工具和设备驱动适用各自的许可条款。
+项目自有和获准重新许可的源码及文档采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。独立开发者可按条款使用、修改和商用。第 2 条排除 Anthropic 及其指定关联主体，要求再分发和衍生作品保留这一限制。该许可属于源码可见许可，不符合 [OSI 开源定义第 5 条](https://opensource.org/osd)。
+
+[此前已发布的版本](https://github.com/chaobada10086/MoleculeStudio-RFID/tree/1c548174e3a2c09196f9abd2799dab21c39575bb)仍按 Apache-2.0 授权。未获重新许可的既有贡献保留原授权。第三方构建工具和设备驱动适用各自的许可条款。
